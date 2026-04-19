@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <title>الاعدادات  </title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 font-bold">
+
+<div class="flex min-h-screen">
+
+  <!-- Sidebar -->
+  <div class="w-64 bg-white shadow-md p-4">
+    <h2 class="text-green-700 text-xl font-bold mb-6">مشكاة</h2>
+
+    <ul class="space-y-4 text-gray-600">
+      <li><a href="المستخدمون.html"> <i class="fa-solid fa-users"></i>المستخدمين</a></li>
+      <li> <a href="طلبات المعلمين.html">   <i class="fa-solid fa-user"></i>طلبات معلمين</a></li>
+      <li> <a href="الطلاب.html">  <i class="fa-solid fas fa-user-graduate"></i>   الطلاب</a></li>
+      <li> <a href="المسارات التعليميه .html"> <i class="fa-solid fa-code-branch"></i>المسارات التعليمية</a></li>
+      <li> <a href="الحلقات.html" >    <i class="fa-solid fa-user-group"></i> الحلقات</a></li>
+      <li> <a href="التقارير.html"> <i class="fa-solid fa-file-lines"></i>  التقارير</a></li>
+      <li> <a href="#"> <i class="fa-solid fa-chart-simple"></i>الاشتراكات والدفع</a></li>
+     <li>  <a href="#">   <i class="fa-solid fa-bell"></i> الإشعارات</a></li>
+      <li> <a href="الاعدادات.html" class="text-green-700 font-semibold">   <i class="fa-solid fa-gear"></i> الإعدادات</a></li>
+    </ul>
+
+    <div class="mt-10 text-red-500 cursor-pointer"> <i class="fa-solid fa-right-from-bracket"></i>  تسجيل خروج</div>
+  </div>
+
+  <!-- Main -->
+  <main class="flex-1 p-6">
+
+    <!-- Header -->
+    <div class="flex justify-between items-center mb-6">
+      <div>
+        <h1 class="text-2xl font-bold">التحكم في النظام</h1>
+        <p class="text-gray-500 text-sm">إدارة الإعدادات العامة والصلاحيات</p>
+      </div>
+
+      <input type="text" placeholder="ابحث في الإعدادات..."
+      class="bg-gray-200 px-4 py-2 rounded-lg outline-none text-sm w-64">
+    </div>
+
+    <!-- Top Section -->
+    <div class="grid grid-cols-3 gap-5 mb-6">
+
+      <!-- Server -->
+      <div class="bg-white p-5 rounded-xl shadow-sm">
+        <div class="flex justify-between mb-4">
+          <h3 class="font-bold">حالة الخادم</h3>
+          <i class="fa-solid fa-server text-green-600"></i>
+        </div>
+
+        <p class="text-sm mb-1">استهلاك المعالج</p>
+        <div class="bg-gray-200 h-2 rounded mb-3">
+          <div class="bg-green-600 h-2 rounded w-[24%]"></div>
+        </div>
+
+        <p class="text-sm mb-1"> الذاكرة العشوائيه(3.2 / 8GB)</p>
+        <div class="bg-gray-200 h-2 rounded">
+          <div class="bg-green-600 h-2 rounded w-[40%]"></div>
+        </div>
+      </div>
+
+      <!-- Activity -->
+      <div class="bg-white p-5 rounded-xl shadow-sm">
+        <div class="flex justify-between mb-4">
+          <h3 class="font-bold">آخر النشاطات الأمنية</h3>
+          <i class="fa-solid fa-shield-halved text-red-500"></i>
+        </div>
+
+        <div class="space-y-3 text-sm">
+          <div>
+            <p class="text-green-600">● دخول ناجح</p>
+            <p class="text-gray-400 text-xs">192.168.1.1</p>
+          </div>
+
+          <div>
+            <p class="text-red-500">● محاولة فاشلة</p>
+            <p class="text-gray-400 text-xs">45.12.33.102</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Settings -->
+      <div class="bg-white p-5 rounded-xl shadow-sm">
+
+        <div class="flex justify-between mb-4">
+          <h3 class="font-bold">الإعدادات العامة</h3>
+          <button class="bg-green-700 text-white px-3 py-1 rounded-lg text-sm">
+            حفظ التغييرات
+          </button>
+        </div>
+
+        <div class="space-y-2 text-sm">
+          <p><span class="text-gray-500">اسم المؤسسة:</span> أكاديمية مشكاة</p>
+          <p><span class="text-gray-500">الدومين:</span> mishkah.edu.sa</p>
+          <p><span class="text-gray-500">البريد:</span> admin@mishkah.edu.sa</p>
+          <p><span class="text-gray-500">المنطقة:</span> الرياض (GMT+3)</p>
+        </div>
+
+        <!-- Toggle -->
+        <div class="mt-4 flex justify-between items-center bg-green-50 p-3 rounded-lg">
+          <p class="text-sm">وضع الصيانة</p>
+
+          <div id="toggle"
+            class="w-12 h-6 bg-gray-300 rounded-full cursor-pointer relative transition">
+
+            <div id="circle"
+              class="w-5 h-5 bg-white rounded-full absolute top-0.5 right-0.5 transition">
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Roles -->
+    <div class="bg-white p-5 rounded-xl shadow-sm mb-6">
+
+      <div class="flex justify-between mb-4">
+        <h3 class="font-bold">إدارة الصلاحيات والأدوار</h3>
+        
+        <button class="text-green-700 text-sm">
+          <i class="fa-solid fa-plus"></i> إضافة دور جديد
+        </button>
+      </div>
+
+      <div class="grid grid-cols-3 gap-4">
+
+        <div class="border p-4 rounded-lg hover:shadow">
+          <h4 class="font-bold text-gray-600 bg-green-200 px-2 py-1 rounded mb-2 ">المدير العام</h4>
+          <p >إدارة كاملة</p>
+          <p class="text-sm text-gray-500 mb-2"> صلاحيات مطلقه للتحكم في كافة موارد النظام والبيانات الحساسه</p>
+          <span class="text-xs bg-gray-200 px-2 py-1 rounded">كل الصلاحيات</span>
+         <span class="text-xs bg-gray-200 px-2 py-1 rounded">ادارة قواعد البيانات  </span>
+
+        </div>
+
+        <div class="border p-4 rounded-lg hover:shadow border-green-600">
+          <h4 class="font-bold text-gray-600 bg-green-200 px-2 py-1 rounded mb-2 ">المعلم</h4>
+          <p >إدارة المحتوي التعليمي</p>
+          <p class="text-sm text-gray-500 mb-2"> صلاحيات ادارة الحلقات, تقييم الطلاب, ورفع المواد التعليميه</p>
+          <span class="text-xs bg-gray-200 px-2 py-1 rounded"> الحضور والغياب </span>
+            <span class="text-xs bg-gray-200 px-2 py-1 rounded">  ارسال تقارير </span>
+        </div>
+
+        <div class="border p-4 rounded-lg hover:shadow">
+          <h4 class="font-bold text-gray-600 bg-gray-200 px-2 py-1 rounded mb-2">الطالب</h4>
+          <p >وصول محدود</p>
+          <p class="text-sm text-gray-500 mb-2"> عروض الدروس, المشاركة في الحلقات , وعرض الملف الشخصي فقط</p>
+          <span class="text-xs bg-gray-200 px-2 py-1 rounded">عرض المحتوي</span>
+           <span class="text-xs bg-gray-200 px-2 py-1 rounded">المراسله  </span>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Integrations -->
+    <div class="grid grid-cols-2 gap-5">
+
+      <div class="bg-white p-4 rounded-xl flex justify-between items-center shadow-sm">
+        <div class="flex items-center gap-3">
+          <i class="fa-brands fa-google text-2xl text-green-600"></i>
+          <div>
+            <p class="font-bold">Google Workspace</p>
+            <p class="text-sm text-gray-500">مزامنة تقويم المعلمين والطلاب تلقائيا</p>
+          </div>
+        </div>
+        <span class="bg-green-100 text-green-700 px-3 py-1 rounded">متصل</span>
+      </div>
+
+      <div class="bg-white p-4 rounded-xl flex justify-between items-center shadow-sm">
+        <div class="flex items-center gap-3">
+          <i class="fa-brands fa-slack text-2xl text-purple-600"></i>
+          <div>
+            <p class="font-bold"> تكامل Slack </p>
+            <p class="text-sm text-gray-500">إرسال تنبيهات النظام مباشرة الي قنوات الفريق</p>
+          </div>
+        </div>
+        <button class="border px-3 py-1 rounded">تفعيل</button>
+      </div>
+
+    </div>
+
+  </main>
+
+</div>
+
+</body>
+</html>
